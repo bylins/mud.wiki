@@ -1,6 +1,8 @@
 https://mega.nz/#!iCRFSKZa!Ari-r1_-UVbO0K8chd1tGnZXsha9SUxY2iVqgd1ICxc
 Полностью готовый и настроенный образ для кодинга былин (Visual Studio Community 2017 + Windows 8.1)
 
+Зеркало ftp://ftp.cputick.net/bylins.vdi
+
 Инструкция:
 
 Качаете VirtualBox, устанавливаете. (https://www.virtualbox.org/wiki/Downloads, ссылка Windows hosts)
